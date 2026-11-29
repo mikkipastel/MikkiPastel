@@ -38,11 +38,11 @@ I am a full-time Android Developer and part-time Content Creator in MikkiPastel.
 
 ## 📺 Latest YouTube Videos ([youtube.com](https://www.youtube.com/@MikkiPastel))
 <!-- YOUTUBE:START -->
+- [แกะกล่องจุ่มกล่อง picocici Toy Story collection ที่ Central World จ้า](https://www.youtube.com/shorts/jvJOXGOPQko)
 - [สตาฟงาน DevFest Bangkok 2026 วันที่สอง กับ 1 session จากพี่ตี๋ กับ 1 workshop ของพี่เอก #devfest](https://www.youtube.com/shorts/0AywlRAZ5RA)
 - [สตาฟงาน DevFest Bangkok 2026 วันแรกทำอะไรบ้าง #devfest](https://www.youtube.com/shorts/vzpISfjMCOo)
 - [How-to ติดตั้ง widget บน Android](https://www.youtube.com/shorts/5HnjT-jReJw)
 - [งาน LINE DEV CONF 2026 มีอะไรน่ารู้บ้าง? #LINEDEVCONF2026](https://www.youtube.com/watch?v=r23HL-19iXU)
-- [บรรยากาศงาน Google IO Extended 2026 ในฐานะสตาฟ #GoogleIO #GDG #GDGBangkok #IOExtended #IOExtendedBKK](https://www.youtube.com/shorts/Xtu3czPlmPg)
 <!-- YOUTUBE:END -->
 
 ## 💻 My Tech Stack
