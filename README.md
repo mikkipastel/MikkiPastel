@@ -38,11 +38,11 @@ I am a full-time Android Developer and part-time Content Creator in MikkiPastel.
 
 ## 📺 Latest YouTube Videos ([youtube.com](https://www.youtube.com/@MikkiPastel))
 <!-- YOUTUBE:START -->
+- [กล้องเล็ก ๆ แบบนี้ใช้ได้จริงไหม? และใช้ยังไง? คลิปนี้มีคำตอบจ้า สอนใช้กล้อง picocici อย่างละเอียดเลย](https://www.youtube.com/shorts/JT917lHkqbU)
 - [แตะจ่ายแปปเดียวไวจนตกใจ! เสียงน้องดังจนแม่ก็ตกใจเหมือนกัน 55555 เป็นการจ่ายเงินไวที่สุดในชีวิตล้าว](https://www.youtube.com/shorts/LbRAllAKjZk)
 - [แกะกล่องจุ่มกล่อง picocici Toy Story collection ที่ Central World จ้า](https://www.youtube.com/shorts/jvJOXGOPQko)
 - [สตาฟงาน DevFest Bangkok 2026 วันที่สอง กับ 1 session จากพี่ตี๋ กับ 1 workshop ของพี่เอก #devfest](https://www.youtube.com/shorts/0AywlRAZ5RA)
 - [สตาฟงาน DevFest Bangkok 2026 วันแรกทำอะไรบ้าง #devfest](https://www.youtube.com/shorts/vzpISfjMCOo)
-- [How-to ติดตั้ง widget บน Android](https://www.youtube.com/shorts/5HnjT-jReJw)
 <!-- YOUTUBE:END -->
 
 ## 💻 My Tech Stack
