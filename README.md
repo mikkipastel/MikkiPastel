@@ -20,7 +20,7 @@ I am a full-time Android Developer and part-time Content Creator in MikkiPastel.
 
 ## 📖 Latest Blog ([mikkipastel.com](https://www.mikkipastel.com/))
 <!-- BLOG:START -->
-- [ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP](https://www.mikkipastel.com/ai-word-model-harness-skill-context-mcp/)
+- [ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP](https://www.mikkipastel.com/ai-word-model-harness-skill-context/)
 - [สอนสร้าง video ด้วย Dream Render แบบจับมือทำ](https://www.mikkipastel.com/how-to-create-ai-video-dream-render/)
 - [สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น?](https://www.mikkipastel.com/google-antigravity-remote-control/)
 - [เป็นสตาฟงาน DevFest Bangkok 2026 ได้ฟัง session อะไรบ้าง?](https://www.mikkipastel.com/devfest-bangkok-2026/)
